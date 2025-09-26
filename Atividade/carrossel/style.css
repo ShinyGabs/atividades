@@ -1,0 +1,67 @@
+body {
+    background-color: rgb(34, 34, 34);
+    font-family: Inter, sans-serif;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.carrossel-container {
+    width: 80%;
+    max-width: 1000px;
+    position: relative;
+    overflow: hidden;
+}
+
+.carrossel-track {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+}
+.carrossel-slide {
+    flex-shrink: 0;
+    width: 100%;
+}
+
+.carrossel-slide img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.carrossel-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    z-index: 10;
+    padding: 0;
+}
+
+.carrossel-button img {
+    width: 50px;
+    height: 50px;
+    filter: drop-shadow(0 0 5px rgba(0, 0, 0, 0.5));
+}
+
+.carrossel-button.prev {
+    left: 10px;
+}
+
+.carrossel-button.next {
+    right: 10px;
+}
+
+.carrossel-button.hidden {
+    display: none;
+}

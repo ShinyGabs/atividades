@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechForum</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="icon" href=forum.png type="icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">TechForum</div>
+                <nav>
+                    <ul>
+                        <li><a href="#" id="nav-inicio">Início</a></li>
+                        <li><a href="#" id="nav-topicos">Hot Topics</a></li>
+                        <li><a href="#" id="nav-regras">Regras</a></li>
+                        <li><a href="#" id="nav-ajuda">Ajuda</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- login -->
+        <section id="login-section" class="login-section">
+            <h2>Login no Fórum</h2>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="username">Usuário</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Senha</label>
+                    <div class="password-container">
+                        <input type="password" id="password" name="password" required>
+                        <span class="toggle-password" id="toggle-password">👁️</span>
+                    </div>
+                </div>
+                <button type="submit">Entrar</button>
+                <div id="error-message" class="error-message">Usuário ou senha incorretos!</div>
+            </form>
+        </section>
+
+        <!-- area do forum (só aparece apos login) -->
+        <section id="forum-section" class="forum-section">
+            <div class="forum-header">
+                <h1 class="forum-title">Bem-vindo ao TechForum!</h1>
+                <button id="logout-btn" class="logout-btn">Sair</button>
+            </div>
+
+            <!-- criar novo topico -->
+            <div class="new-topic-section">
+                <h3>Criar Novo Tópico</h3>
+                <form id="new-topic-form" class="topic-form">
+                    <div class="form-group">
+                        <label for="topic-title">Título do Tópico</label>
+                        <input type="text" id="topic-title" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="topic-content">Conteúdo</label>
+                        <textarea id="topic-content" placeholder="Descreva seu tópico..." required></textarea>
+                    </div>
+                    <button type="submit">Criar Tópico</button>
+                </form>
+            </div>
+
+            <!-- lista de topicos -->
+            <div class="topics-section">
+                <h3>Tópicos do Fórum</h3>
+                <div id="topics-list" class="topics-list">
+                    <!-- topicos entram aqui atraves do JS -->
+                </div>
+            </div>
+
+            <!-- Modal pra ver topicos e respostas -->
+            <div id="topic-modal" class="modal">
+                <div class="modal-content">
+                    <span class="close-modal">&times;</span>
+                    <div id="modal-topic-content">
+                        <!-- conteudo do topico fica aqui -->
+                    </div>
+                    <div class="replies-section">
+                        <h4>Respostas</h4>
+                        <div id="replies-list" class="replies-list">
+                            <!-- respostas entram aqui -->
+                        </div>
+                        <form id="reply-form" class="reply-form">
+                            <textarea id="reply-content" placeholder="Digite sua resposta..." required></textarea>
+                            <button type="submit">Enviar Resposta</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 TechForum. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

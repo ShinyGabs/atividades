@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrossel de Paisagens Bonitas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="icon" href=imagens/favicon/carousel.png type="icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Beautiful Landscapes</h1>
+
+    <div class="carrossel-container">
+        <div class="carrossel-track">
+            <div id="slide1" class="carrossel-slide">
+                <picture>
+                    <source media="(max-width:600px)" srcset="imagens/floweryriver/floweryriver-600.png">
+                    <source media="(max-width:750px)" srcset="imagens/auroraboreal1/floweryriver-750.png">
+                    <img src="imagens/floweryriver/floweryriver.png" alt="Rio arrodeado de flores">
+                </picture>
+            </div>
+            <div id="slide2" class="carrossel-slide">
+                <picture>
+                    <source media="(max-width:600px)" srcset="imagens/rainyforest/rainyforest-600.png">
+                    <source media="(max-width:750px)" srcset="imagens/rainyforest/rainyforest-750.png">
+                    <img src="imagens/rainyforest/rainyforest.png" alt="Floresta com chuva">
+                </picture>
+            </div>
+            <div id="slide3" class="carrossel-slide">
+                <picture>
+                    <source media="(max-width:600px)" srcset="imagens/riverandforest/riverandforest-600.png">
+                    <source media="(max-width:750px)" srcset="imagens/riverandforest/riverandforest-750.png">
+                    <img src="imagens/riverandforest/riverandforest.png" alt="Rio no meio da floresta">
+                </picture>
+            </div>
+             <div id="slide4" class="carrossel-slide">
+                <picture>
+                    <source media="(max-width:600px)" srcset="imagens/wintermountainsandsea/wintermountainsandsea-600.png">
+                    <source media="(max-width:750px)" srcset="imagens/wintermountainsandsea/wintermountainsandsea-750.png">
+                    <img src="imagens/wintermountainsandsea/wintermountainsandsea.png" alt="Montanhas cobertas de neve perto do mar">
+                </picture>
+            </div>
+             <div id="slide5" class="carrossel-slide">
+                <picture>
+                    <source media="(max-width:600px)" srcset="imagens/rockcircleandsunset/rockcircleandsunset-600.png">
+                    <source media="(max-width:750px)" srcset="imagens/rockcircleandsunset/rockcircleandsunset-750.png.jpg">
+                    <img src="imagens/rockcircleandsunset/rockcircleandsunset.png" alt="Circlo de pedras na grama ao por do sol">
+                </picture>
+            </div>
+        </div>
+        
+        <button id="prevButton" class="carrossel-button prev">
+            <img src="imagens/previous.png" alt="Anterior">
+        </button>
+        <button id="nextButton" class="carrossel-button next">
+            <img src="imagens/forward.png" alt="Próximo">
+        </button>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
